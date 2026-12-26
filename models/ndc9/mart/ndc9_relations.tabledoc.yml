@@ -1,0 +1,42 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title:
+  ja: 日本十進分類法 新訂9版の参照
+  en: NDC 9th edition cross-references
+description:
+  ja: |-
+    ある分類項目から、あわせて見るとよい別の分類項目への参照です。1 行が 1 つの参照です。
+  en: |-
+    References from one class to other classes worth checking. Each row is one reference.
+sources: [ndc9]
+primary_key: [ndc9_code, relation, related_code]
+columns:
+  - name: ndc9_code
+    title:
+      ja: 分類記号
+      en: Class number
+    description:
+      ja: "日本十進分類法 新訂9版の記号。中間見出しは「016/018」のように範囲で表す"
+      en: "Class number in the 9th edition of the Nippon Decimal Classification. Centered headings are ranges such as 016/018"
+  - name: name
+    title:
+      ja: 名前
+      en: Name
+  - name: relation
+    title:
+      ja: 参照の種類
+      en: Relation
+    description:
+      ja: "をも見よ（関連する項目）・注参照（注記が案内する項目）・二者択一（別法の項目から見た、本来の項目）"
+      en: "をも見よ (related class), 注参照 (class named in a note) or 二者択一 (the preferred class, seen from an alternative class)"
+    dimension: categorical
+  - name: related_code
+    title:
+      ja: 相手の分類記号
+      en: Related class number
+  - name: related_name
+    title:
+      ja: 相手の名前
+      en: Related name
+    description:
+      ja: "相手が分類項目に無い範囲などのときは NULL"
+      en: "NULL when the target, such as a range, is not in the classes table"

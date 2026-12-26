@@ -1,0 +1,39 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title:
+  ja: 分類項目と件名標目の対応
+  en: NDC 9th edition classes and NDL subject headings
+description:
+  ja: |-
+    分類記号と、国立国会図書館の件名標目（本の主題を表す言葉）の対応です。1 行が 1 組です。
+
+    - 件名の名前は、`ndl.subject_headings.headings` と `heading_id` で結合すると分かります
+    - 配布元がファイルを作った時点の対応です。その後に削除された件名も含みます
+  en: |-
+    Links between class numbers and the subject headings of the National Diet Library of Japan. Each row is one pair.
+
+    - To get the heading itself, join `ndl.subject_headings.headings` on `heading_id`
+    - The links date from when the publisher made the file, and include headings that were removed later
+sources: [ndc9]
+primary_key: [ndc9_code, heading_id]
+columns:
+  - name: ndc9_code
+    title:
+      ja: 分類記号
+      en: Class number
+    description:
+      ja: "日本十進分類法 新訂9版の記号。中間見出しは「016/018」のように範囲で表す"
+      en: "Class number in the 9th edition of the Nippon Decimal Classification. Centered headings are ranges such as 016/018"
+  - name: heading_id
+    title:
+      ja: 件名の ID
+      en: Heading ID
+    description:
+      ja: "Web NDL Authorities の典拠 ID"
+      en: "Authority ID in Web NDL Authorities"
+  - name: heading_url
+    title:
+      ja: 件名の URL
+      en: Heading URL
+    description:
+      ja: "Web NDL Authorities のページ"
+      en: "Page in Web NDL Authorities"
