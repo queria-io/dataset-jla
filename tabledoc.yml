@@ -1,0 +1,47 @@
+$schema: https://tabledoc.queria.io/schemas/dataset/v1.json
+name: jla
+title:
+  ja: 日本十進分類法（日本図書館協会）
+  en: Nippon Decimal Classification (Japan Library Association)
+description:
+  ja: |-
+    日本の図書館が本を主題で分けるときに使う、日本十進分類法 新訂9版の分類表です。分類記号の名前と上下関係、索引語、国立国会図書館の件名標目との対応を収録しています。「543.6」のような記号が何の分野かを調べられます。
+
+    出典：日本図書館協会「NDCデータ（NDC9版）」（CC BY）。Queria が加工したものです。
+  en: |-
+    The 9th edition of the Nippon Decimal Classification, which libraries in Japan use to arrange books by subject. It has the name and hierarchy of each class number, index terms, and links to the subject headings of the National Diet Library. Use it to see what a number such as 543.6 stands for.
+
+    Source: Japan Library Association, NDC data (9th edition), CC BY. Processed by Queria.
+topics:
+  - 日本十進分類法
+  - NDC
+  - 図書館
+  - 分類
+  - 図書
+  - 件名標目
+language: ja
+licenses:
+  - id: cc-by
+    url: https://www.jla.or.jp/committees/bunrui/ndc-data/
+    title: クリエイティブ・コモンズ 表示（CC BY）
+    commercial_use: true
+    share_alike: false
+    attribution_required: true
+
+sources:
+  - id: ndc9
+    title: NDCデータ（NDC9版）
+    url: https://www.jla.or.jp/committees/bunrui/ndc-data/
+
+contributors:
+  - id: jla
+    title: 日本図書館協会
+    url: https://www.jla.or.jp/
+    roles: [rightsHolder]
+
+update_frequency: irregular
+schemas:
+  - name: ndc9
+    title:
+      ja: 日本十進分類法 新訂9版
+      en: NDC 9th edition

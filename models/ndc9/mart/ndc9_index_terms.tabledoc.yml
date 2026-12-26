@@ -1,0 +1,34 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title:
+  ja: 日本十進分類法 新訂9版の索引語
+  en: NDC 9th edition index terms
+description:
+  ja: |-
+    言葉から分類記号を探すための索引です。1 行が 1 つの分類記号に付いた 1 つの言葉です。
+
+    - 同じ言葉が、分野の違う複数の分類記号に付くことがあります。言葉の後ろの括弧は分野を表します
+  en: |-
+    An index for finding class numbers from words. Each row is one term attached to one class number.
+
+    - The same term can lead to several class numbers in different fields. Parentheses after a term show the field
+sources: [ndc9]
+primary_key: [ndc9_code, term]
+columns:
+  - name: ndc9_code
+    title:
+      ja: 分類記号
+      en: Class number
+    description:
+      ja: "日本十進分類法 新訂9版の記号。中間見出しは「016/018」のように範囲で表す"
+      en: "Class number in the 9th edition of the Nippon Decimal Classification. Centered headings are ranges such as 016/018"
+  - name: term
+    title:
+      ja: 索引語
+      en: Index term
+  - name: readings
+    title:
+      ja: 索引語のよみ
+      en: Readings
+    description:
+      ja: "カタカナ。読み方が複数ある言葉は、すべて入っている"
+      en: "In katakana. Terms with more than one reading have all of them"
