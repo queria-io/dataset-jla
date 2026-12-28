@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: ndc9.classes
 title:
   ja: 日本十進分類法 新訂9版の分類項目
   en: NDC 9th edition classes
