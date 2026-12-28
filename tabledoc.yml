@@ -13,12 +13,20 @@ description:
 
     Source: Japan Library Association, NDC data (9th edition), CC BY. Processed by Queria.
 topics:
-  - 日本十進分類法
-  - NDC
-  - 図書館
-  - 分類
-  - 図書
-  - 件名標目
+  ja:
+    - 日本十進分類法
+    - NDC
+    - 図書館
+    - 分類
+    - 図書
+    - 件名標目
+  en:
+    - Nippon Decimal Classification
+    - NDC
+    - libraries
+    - classification
+    - books
+    - subject headings
 language: ja
 licenses:
   - id: cc-by
